@@ -5,7 +5,7 @@
 # Site
 title: MIKU552
 subtitle: MIKU552的博客
-description: This is my personal blog, come and have a look. 
+description: MIKU552 的博客，记录随笔和备忘。
 keywords: blog
 author: MIKU552
 language: zh-CN
@@ -18,7 +18,7 @@ root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
-  trailing_index: true # Set to false to remove trailing 'index.html' from permalinks
+  trailing_index: false # Set to false to remove trailing 'index.html' from permalinks
   trailing_html: true # Set to false to remove trailing '.html' from permalinks
 
 # Directory
@@ -142,3 +142,8 @@ live2d:
     # use: wanko # 博客根目录/live2d_models/ 下的目录名
     # use: ./wives/wanko # 相对于博客根目录的路径
     # use: https://cdn.jsdelivr.net/npm/live2d-widget-model-wanko@1.0.5/assets/wanko.model.json # 你的自定义 url
+
+# List the public posts and main pages for web search.
+sitemap:
+  tags: false
+  categories: false
