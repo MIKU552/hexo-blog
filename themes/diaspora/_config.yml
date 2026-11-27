@@ -64,6 +64,7 @@ hitokoto: true
 # 链接(可选:facebook,twitter,github,wechat,email)
 links:
     github: https://github.com/MIKU552
+    email: mailto:contact@miku552.top
   
 # 备案
 beian: 

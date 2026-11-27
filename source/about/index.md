@@ -5,6 +5,7 @@ date: 2020-03-21
 
 这里是 MIKU552 的博客，记录随笔和备忘。
 
-- [主页](https://miku552.top/)
+- [主页](https://www.miku552.top/)
 - [GitHub](https://github.com/MIKU552)
+- 联系邮箱：[contact@miku552.top](mailto:contact@miku552.top)
 - [RSS 订阅](/atom.xml)
