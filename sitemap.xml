@@ -2,54 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
-    <loc>https://hexo.miku552.top/2023/02/26/%E5%8E%BB%E6%B5%B7%E8%BE%B9%E7%9C%8B%E6%97%A5%E5%87%BA/</loc>
-    
-    <lastmod>2023-02-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://hexo.miku552.top/about/index.html</loc>
-    
-    <lastmod>2023-02-16</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://hexo.miku552.top/2020/04/30/%E7%BD%91%E7%BB%9C%E7%BC%B4%E8%B4%B9%E5%A4%87%E5%BF%98/</loc>
     
-    <lastmod>2020-07-25</lastmod>
+    <lastmod>2026-11-27</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://hexo.miku552.top/categories/index.html</loc>
+    <loc>https://hexo.miku552.top/2023/02/26/%E5%8E%BB%E6%B5%B7%E8%BE%B9%E7%9C%8B%E6%97%A5%E5%87%BA/</loc>
     
-    <lastmod>2020-07-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://hexo.miku552.top/search/index.html</loc>
-    
-    <lastmod>2020-07-25</lastmod>
+    <lastmod>2026-11-27</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://hexo.miku552.top/tags/index.html</loc>
+    <loc>https://hexo.miku552.top/about/</loc>
     
-    <lastmod>2020-07-25</lastmod>
+    <lastmod>2026-11-27</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -58,61 +31,12 @@
 
   <url>
     <loc>https://hexo.miku552.top/</loc>
-    <lastmod>2023-02-26</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
   
-  <url>
-    <loc>https://hexo.miku552.top/tags/%E5%A4%A7%E5%AD%A6/</loc>
-    <lastmod>2023-02-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://hexo.miku552.top/tags/%E7%94%9F%E6%B4%BB/</loc>
-    <lastmod>2023-02-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://hexo.miku552.top/tags/%E9%A3%8E%E6%99%AF/</loc>
-    <lastmod>2023-02-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://hexo.miku552.top/tags/%E5%A4%87%E5%BF%98/</loc>
-    <lastmod>2023-02-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://hexo.miku552.top/tags/%E7%BC%B4%E8%B4%B9/</loc>
-    <lastmod>2023-02-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
 
-  
-  <url>
-    <loc>https://hexo.miku552.top/categories/%E5%A4%A7%E5%AD%A6/</loc>
-    <lastmod>2023-02-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://hexo.miku552.top/categories/%E7%BC%B4%E8%B4%B9/</loc>
-    <lastmod>2023-02-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
   
 </urlset>
