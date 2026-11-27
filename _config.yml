@@ -111,7 +111,7 @@ feed:
 deploy:
   type: git
   repo: 
-      github: git@github.com:MIKU552/miku552hexo.github.io.git
+      github: git@github.com:MIKU552/hexo-blog.git
       # coding: git@e.coding.net:miku552/miku552hexo.git
   branch: master
 

@@ -88,7 +88,7 @@ gitalk:
     # 应用秘钥
     clientSecret: ""
     # issue仓库名
-    repo: 'miku552hexo.github.io'
+    repo: 'hexo-blog'
     # Github名
     owner: 'MIKU552'
     # Github名
