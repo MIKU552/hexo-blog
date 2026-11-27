@@ -13,18 +13,18 @@
 	</div>
 	</center>
 	
-    <% const socialLabels = { github: 'GitHub', email: '联系邮箱' }; %>
+<% const socialLabels = { github: 'GitHub', email: '联系邮箱' }; -%>
     <p class="footerlinks">
-        <% for (const [name, href] of Object.entries(theme.links || {})) { %>
-            <% const label = socialLabels[name] || name; %>
-            <a href="<%= href %>" aria-label="<%= label %>" title="<%= label %>"<% if (!href.startsWith('mailto:')) { %> target="_blank" rel="noopener"<% } %>>
-                <% if (socialLabels[name]) { %>
-                    <img src="<%= url_for('/img/social/' + name + '.svg') %>" width="26" height="26" alt="">
-                <% } else { %>
-                    <span class="iconfont icon-<%= name %>" aria-hidden="true"></span>
-                <% } %>
-            </a>
-        <% } %>
+<% for (const [name, href] of Object.entries(theme.links || {})) {
+    const label = socialLabels[name] || name; -%>
+        <a href="<%= href %>" aria-label="<%= label %>" title="<%= label %>"<% if (!href.startsWith('mailto:')) { %> target="_blank" rel="noopener"<% } %>>
+<% if (socialLabels[name]) { -%>
+            <img src="<%= url_for('/img/social/' + name + '.svg') %>" width="26" height="26" alt="">
+<% } else { -%>
+            <span class="iconfont icon-<%= name %>" aria-hidden="true"></span>
+<% } -%>
+        </a>
+<% } -%>
     </p>
 	
     <p id="copyright">
