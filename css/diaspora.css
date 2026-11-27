@@ -91,9 +91,10 @@ body.mu .icon-logo {color:#333;}
 .nav p a {color:#999;text-decoration:underline;}
 .nav p:first-letter {font-family:sans-serif;}
 .nav .hitokoto {text-align:center;font-size: 16px;margin: 10% auto 10px;padding: 10px 20px 10px;color: darkgray;max-width:800;}
-.nav .footerlinks {font-size: 45px; margin: 20px 1px 30px;padding: 10px 1px 10px;}
-.nav .footerlinks a {font-size: 35px; text-decoration:none;}
-.nav .footerlinks a:hover { color: #737373;}/* 鼠标移动到链接上 */
+.nav .footerlinks {display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin:20px 0 30px; padding:10px 0;}
+.nav .footerlinks a {display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; color:#666; text-decoration:none;}
+.nav .footerlinks img {display:block; opacity:.65;}
+.nav .footerlinks a:hover img, .nav .footerlinks a:focus-visible img {opacity:1;}
 
 .set {display:block;max-width:768px;margin:0 auto 30px;line-height:2;padding-left:30px}
 .set h3 {font-size:22px;font-weight:500;margin:15px 0 20px}
