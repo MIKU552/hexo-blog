@@ -3,11 +3,11 @@
     <span id="config-title" style="display:none"><%= config.title %></span>
     <div id="loader"></div>
     <%- body %>
+    <script defer src="<%= url_for('/js/analytics.js') %>?v=1"></script>
     <% if (theme.cloudflare_web_analytics_token) { %>
     <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='<%= JSON.stringify({token: theme.cloudflare_web_analytics_token}) %>'></script>
     <% } %>
 </body>
 <%- partial('_partial/scripts', null, {cache: true}) %>
 <%- partial('_partial/mathjax', null, {cache: true}) %>
-<%- partial("_partial/google-analytics", {cache: true}) %>
 </html>

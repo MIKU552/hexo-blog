@@ -48,6 +48,7 @@ var Diaspora = {
                 setTimeout(function() {
                     $('#preview').removeClass('show');
                     $('#container').show();
+                    document.dispatchEvent(new Event('analytics:page'));
                     window.scrollTo(0, parseInt($('#container').data('scroll')));
                     setTimeout(function() {
                         $('#preview').html('');
@@ -59,6 +60,7 @@ var Diaspora = {
                 Diaspora.L(state.u, function(data) {
                     document.title = state.t;
                     $('#preview').html($(data).filter('#single'));
+                    document.dispatchEvent(new Event('analytics:page'));
                     Diaspora.preview();
                     setTimeout(function() { Diaspora.player(); }, 0);
                 });
@@ -88,6 +90,7 @@ var Diaspora = {
             }
             document.title = title;
             $('#preview').html($(data).filter('#single'))
+            document.dispatchEvent(new Event('analytics:page'));
             switch (flag) {
                 case 'push':
                     Diaspora.preview()
