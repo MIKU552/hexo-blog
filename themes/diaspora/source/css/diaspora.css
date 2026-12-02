@@ -74,9 +74,35 @@ body.touch #top {position:relative;}
 .scrollbar {position:absolute;height:2px;width:10px;top:0;background-color:#50bcb6;-webkit-transition:width .5s ease;-moz-transition:width .5s ease;transition:width .5s ease;}
 body.touch .scrollbar {display:none;}
 .nav {position:fixed;height:100%;width:100%;background:rgba(255,255,255,.97);z-index:3;top:-100%;-webkit-transition:top 0.3s cubic-bezier(0.4,0,0.2,1);-moz-transition:top 0.3s cubic-bezier(0.4,0,0.2,1);transition:top 0.3s cubic-bezier(0.4,0,0.2,1);}
-body:has(> #cookie-preferences:not([hidden])) #live2d-widget {
-  visibility: hidden;
+#cookie-preferences {
+  inset-inline: max(1rem, env(safe-area-inset-left)) auto;
 }
+
+@media (max-width: 640px) {
+  :root {
+    --cookie-live2d-scale: .55;
+    --cookie-live2d-clearance: calc(400px * var(--cookie-live2d-scale));
+  }
+
+  #cookie-preferences {
+    inset-inline: max(.75rem, env(safe-area-inset-left), env(safe-area-inset-right));
+    inset-block-end: calc(var(--cookie-live2d-clearance) + max(.75rem, env(safe-area-inset-bottom)));
+    width: auto;
+    max-height: calc(100dvh - var(--cookie-live2d-clearance) - 1.5rem - env(safe-area-inset-bottom));
+  }
+
+  body:has(> #cookie-preferences:not([hidden])) #live2d-widget {
+    scale: var(--cookie-live2d-scale);
+    transform-origin: right bottom;
+  }
+}
+
+@media (max-width: 640px) and (max-height: 520px) {
+  :root {
+    --cookie-live2d-scale: .35;
+  }
+}
+
 body.mu {overflow:hidden;height:100%;}
 html.mu {height:100%;}
 body.mu .icon-menu {color:#333;background: none;}
