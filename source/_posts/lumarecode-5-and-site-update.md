@@ -44,3 +44,7 @@ categories:
 项目官网换上了新截图。点外观图标可以选跟随系统、浅色或深色，默认跟随系统，页面和应用截图会一起切换。个人主页用 Material 3 Expressive 重做了布局，补上多语言和外观选项。窄屏下项目卡片上下排列，页面内容较少时，页脚也会贴在浏览器视口底部。主站迁到 Cloudflare Pages，`miku552.top` 自动跳转到 `www.miku552.top`，站点地图统一交给同一个 Google Search Console 网域资源管理。 [映码官网](https://lumarecode.miku552.top/zh/) · [个人主页](https://www.miku552.top/)
 
 Hexo 博客同步更新了导航和主题配置，也整理了旧内容和仓库历史。现在推送 Hexo 源码后，由 GitHub Actions 构建并部署到 GitHub Pages，原来的访问地址继续使用。 [Hexo 博客](https://hexo.miku552.top/)
+
+## Codex 用量
+
+按 Codex 的本地记录，主对话的任务回合累计运行约 **74 小时 23 分钟**，包含工具执行和等待。主对话和子任务合计处理了 **1,930,936,876 个 token**，其中约 **98.5%** 是缓存输入。
